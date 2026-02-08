@@ -4,7 +4,7 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Input } from '@/components/ui/input';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Search, Menu, BookOpen, Users, Info, Settings, Library } from 'lucide-react';
+import { Search, Menu, BookOpen, Users, Info, Settings, Library, Bot } from 'lucide-react';
 import { Logo } from '@/components/icons/logo';
 import { ThemeToggle } from '@/components/theme-toggle';
 import { LanguageSwitcher } from '@/components/language-switcher';
@@ -12,6 +12,7 @@ import { user } from '@/data/users';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const navItems = [
+  { href: '/agent-query', label: 'AI Agent', icon: Bot },
   { href: '/topics', label: 'Topics', icon: BookOpen },
   { href: '/scholars', label: 'Scholars', icon: Users },
   { href: '/about', label: 'About', icon: Info },
